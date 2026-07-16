@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapters | Hope For Hearing</title>
+<link rel="icon" href="assets/images/icon.png">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink: 'rgba(0,0,0,0.9)',
+        muted: '#666666',
+        page: '#f7fafc',
+        teal: '#1fb5ba',
+        tealdark: '#178f93',
+        tealtint: 'rgba(31,181,186,0.14)',
+      },
+      fontFamily: {
+        sans: ['Arial','Helvetica','Segoe UI','sans-serif'],
+      },
+      fontSize: {
+        xs: ['14px', { lineHeight: '20px' }],
+        sm: ['16px', { lineHeight: '26px' }],
+      }
+    }
+  }
+}
+</script>
+<style>
+  body {
+    -webkit-font-smoothing: antialiased;
+    background-color: #f7fafc;
+  }
+  /* soft decorative washes for white sections, calm not a tech grid */
+  .tex-white {
+    background-color: #ffffff;
+    background-image:
+      radial-gradient(640px 320px at 12% 0%, rgba(31,181,186,0.06), transparent 70%),
+      radial-gradient(520px 280px at 88% 20%, rgba(0,0,0,0.03), transparent 70%);
+  }
+  /* discrete spinning ring of light on the Donate button border only */
+  @property --ga { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+  @keyframes glowspin { to { --ga: 360deg; } }
+  .glow { position: relative; box-shadow: 0 0 12px rgba(31,181,186,0.22); }
+  .glow::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 9999px;
+    padding: 3px;
+    background: conic-gradient(from var(--ga),
+      rgba(31,181,186,0) 0deg,
+      rgba(127,240,244,0.9) 70deg,
+      rgba(255,255,255,0.95) 100deg,
+      rgba(127,240,244,0.9) 130deg,
+      rgba(31,181,186,0) 200deg,
+      rgba(31,181,186,0) 360deg);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    animation: glowspin 3s linear infinite;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body class="font-sans text-ink">
+
+<header class="bg-white sticky top-0 z-50 shadow-sm">
+  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="shrink-0">
+      <img src="assets/images/logo-black.png" alt="Hope For Hearing" class="h-10 w-auto">
+    </a>
+    <nav class="hidden lg:flex items-center gap-6 text-sm"><a href="index.html" class="text-ink/70 hover:text-ink">Home</a><a href="about.html" class="text-ink/70 hover:text-ink">About</a><a href="team.html" class="text-ink/70 hover:text-ink">Team</a><a href="hearing-loss.html" class="text-ink/70 hover:text-ink">Hearing Loss</a><a href="chapters.html" class="text-ink font-semibold">Chapters</a><a href="highlights.html" class="text-ink/70 hover:text-ink">Highlights</a><a href="contact.html" class="text-ink/70 hover:text-ink">Contact</a></nav>
+    <div class="flex items-center gap-4">
+      <a href="contact.html" class="hidden md:inline text-sm text-ink/70 hover:text-ink">Get Involved</a>
+      <a href="https://secure.sunnybrook.ca/registrant/TeamFundraisingPage.aspx?teamID=1008277" target="_blank" rel="noopener" class="glow text-sm font-semibold bg-teal text-white rounded-full px-6 py-2.5 hover:bg-tealdark">Donate</a>
+    </div>
+  </div>
+</header>
+
+<section class="tex-white">
+  <div class="max-w-4xl mx-auto px-6 pt-20 pb-16 text-center">
+    <p class="inline-block text-xs font-medium text-tealdark bg-tealtint rounded-full px-3 py-1 mb-5">Across Canada</p>
+    <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-5">Our chapters</h1>
+    <p class="text-muted text-lg max-w-2xl mx-auto">A network of student-led chapters at schools and universities across Canada, each running its own fundraisers and awareness campaigns.</p>
+  </div>
+</section>
+
+<section class="pb-16">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
+        <img src="assets/images/chapter-queens.jpg" alt="Queen's University" class="w-full h-44 object-cover">
+        <div class="p-5">
+          <p class="font-semibold">Queen's University</p>
+          <p class="text-xs text-muted">Kingston, ON</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
+        <img src="assets/images/chapter-kw.jpg" alt="Kitchener Waterloo" class="w-full h-44 object-cover">
+        <div class="p-5">
+          <p class="font-semibold">Kitchener Waterloo</p>
+          <p class="text-xs text-muted">Waterloo, ON</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
+        <img src="assets/images/chapter-yorkschool.jpg" alt="The York School" class="w-full h-44 object-cover">
+        <div class="p-5">
+          <p class="font-semibold">The York School</p>
+          <p class="text-xs text-muted">Toronto, ON</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
+        <img src="assets/images/chapter-yorkmills.jpg" alt="York Mills C.I." class="w-full h-44 object-cover">
+        <div class="p-5">
+          <p class="font-semibold">York Mills C.I.</p>
+          <p class="text-xs text-muted">Toronto, ON</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
+        <img src="assets/images/chapter-earlhaig.jpg" alt="Earl Haig S.S." class="w-full h-44 object-cover">
+        <div class="p-5">
+          <p class="font-semibold">Earl Haig S.S.</p>
+          <p class="text-xs text-muted">Toronto, ON</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
+        <img src="assets/images/chapter-ucc.jpg" alt="Upper Canada College" class="w-full h-44 object-cover">
+        <div class="p-5">
+          <p class="font-semibold">Upper Canada College</p>
+          <p class="text-xs text-muted">Toronto, ON</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
+        <img src="assets/images/chapter-stjohn.jpg" alt="St. John H.S." class="w-full h-44 object-cover">
+        <div class="p-5">
+          <p class="font-semibold">St. John H.S.</p>
+          <p class="text-xs text-muted">New Brunswick</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
+        <img src="assets/images/chapter-standrews.jpg" alt="St. Andrew's" class="w-full h-44 object-cover">
+        <div class="p-5">
+          <p class="font-semibold">St. Andrew's</p>
+          <p class="text-xs text-muted">Aurora, ON</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
+        <img src="assets/images/chapter-branksome.jpg" alt="Branksome Hall" class="w-full h-44 object-cover">
+        <div class="p-5">
+          <p class="font-semibold">Branksome Hall</p>
+          <p class="text-xs text-muted">Toronto, ON</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
+        <img src="assets/images/chapter-abbeypark.jpg" alt="Abbey Park H.S." class="w-full h-44 object-cover">
+        <div class="p-5">
+          <p class="font-semibold">Abbey Park H.S.</p>
+          <p class="text-xs text-muted">Oakville, ON</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
+        <img src="assets/images/chapter-wlmac.jpg" alt="WLMAC" class="w-full h-44 object-cover">
+        <div class="p-5">
+          <p class="font-semibold">WLMAC</p>
+          <p class="text-xs text-muted">Toronto, ON</p>
+        </div>
+      </div>
+      <div class="rounded-2xl p-6 bg-tealtint flex flex-col justify-center">
+        <p class="font-semibold mb-2">Start a chapter at your school</p>
+        <p class="text-sm text-ink/70 mb-4">We provide the playbook, materials, and mentorship. You bring the energy.</p>
+        <a href="contact.html" class="inline-block bg-ink text-white text-sm font-medium rounded-full px-5 py-2.5 self-start hover:bg-black">Get Involved</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="pt-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="md:flex md:justify-between mb-16 gap-10">
+      <div class="mb-10 md:mb-0 max-w-xs">
+        <a href="index.html" class="inline-block mb-4"><img src="assets/images/logo-black.png" alt="Hope For Hearing" class="h-10 w-auto"></a>
+        <p class="text-sm text-muted mb-5">A student-led nonprofit raising funds and awareness for hearing loss across Canada, in support of Sunnybrook's Cochlear Implant Program.</p>
+        <a href="https://secure.sunnybrook.ca/registrant/TeamFundraisingPage.aspx?teamID=1008277" target="_blank" rel="noopener" class="inline-block bg-ink text-white text-sm font-medium rounded-full px-5 py-2.5 hover:bg-black">Donate</a>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-10 text-sm">
+        <div>
+          <p class="font-semibold mb-3">Quick Links</p>
+          <ul class="space-y-2 text-muted">
+            <li><a href="about.html" class="hover:text-ink">Our Mission</a></li>
+            <li><a href="team.html" class="hover:text-ink">Executive Team</a></li>
+            <li><a href="chapters.html" class="hover:text-ink">Chapters</a></li>
+            <li><a href="highlights.html" class="hover:text-ink">Highlights</a></li>
+            <li><a href="contact.html" class="hover:text-ink">Get Involved</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold mb-3">Get in Touch</p>
+          <ul class="space-y-2 text-muted">
+            <li><a href="tel:2679518429" class="hover:text-ink">267-951-8429</a></li>
+            <li><a href="mailto:info@hopeforhearing.ca" class="hover:text-ink">info@hopeforhearing.ca</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold mb-3">Socials</p>
+          <ul class="space-y-2 text-muted">
+            <li><a href="https://www.instagram.com/hopeforhearing/" target="_blank" rel="noopener" class="hover:text-ink">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/company/hopeforhearing" target="_blank" rel="noopener" class="hover:text-ink">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-black/10 py-6 text-xs text-muted flex flex-wrap gap-2 justify-between">
+      <span>&copy; 2026 Hope For Hearing. All rights reserved.</span>
+      <span>Partnered with the Sunnybrook Foundation</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Highlights | Hope For Hearing</title>
+<link rel="icon" href="assets/images/icon.png">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink: 'rgba(0,0,0,0.9)',
+        muted: '#666666',
+        page: '#f7fafc',
+        teal: '#1fb5ba',
+        tealdark: '#178f93',
+        tealtint: 'rgba(31,181,186,0.14)',
+      },
+      fontFamily: {
+        sans: ['Arial','Helvetica','Segoe UI','sans-serif'],
+      },
+      fontSize: {
+        xs: ['14px', { lineHeight: '20px' }],
+        sm: ['16px', { lineHeight: '26px' }],
+      }
+    }
+  }
+}
+</script>
+<style>
+  body {
+    -webkit-font-smoothing: antialiased;
+    background-color: #f7fafc;
+  }
+  /* soft decorative washes for white sections, calm not a tech grid */
+  .tex-white {
+    background-color: #ffffff;
+    background-image:
+      radial-gradient(640px 320px at 12% 0%, rgba(31,181,186,0.06), transparent 70%),
+      radial-gradient(520px 280px at 88% 20%, rgba(0,0,0,0.03), transparent 70%);
+  }
+  /* discrete spinning ring of light on the Donate button border only */
+  @property --ga { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+  @keyframes glowspin { to { --ga: 360deg; } }
+  .glow { position: relative; box-shadow: 0 0 12px rgba(31,181,186,0.22); }
+  .glow::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 9999px;
+    padding: 3px;
+    background: conic-gradient(from var(--ga),
+      rgba(31,181,186,0) 0deg,
+      rgba(127,240,244,0.9) 70deg,
+      rgba(255,255,255,0.95) 100deg,
+      rgba(127,240,244,0.9) 130deg,
+      rgba(31,181,186,0) 200deg,
+      rgba(31,181,186,0) 360deg);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    animation: glowspin 3s linear infinite;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body class="font-sans text-ink">
+
+<header class="bg-white sticky top-0 z-50 shadow-sm">
+  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="shrink-0">
+      <img src="assets/images/logo-black.png" alt="Hope For Hearing" class="h-10 w-auto">
+    </a>
+    <nav class="hidden lg:flex items-center gap-6 text-sm"><a href="index.html" class="text-ink/70 hover:text-ink">Home</a><a href="about.html" class="text-ink/70 hover:text-ink">About</a><a href="team.html" class="text-ink/70 hover:text-ink">Team</a><a href="hearing-loss.html" class="text-ink/70 hover:text-ink">Hearing Loss</a><a href="chapters.html" class="text-ink/70 hover:text-ink">Chapters</a><a href="highlights.html" class="text-ink font-semibold">Highlights</a><a href="contact.html" class="text-ink/70 hover:text-ink">Contact</a></nav>
+    <div class="flex items-center gap-4">
+      <a href="contact.html" class="hidden md:inline text-sm text-ink/70 hover:text-ink">Get Involved</a>
+      <a href="https://secure.sunnybrook.ca/registrant/TeamFundraisingPage.aspx?teamID=1008277" target="_blank" rel="noopener" class="glow text-sm font-semibold bg-teal text-white rounded-full px-6 py-2.5 hover:bg-tealdark">Donate</a>
+    </div>
+  </div>
+</header>
+
+<section class="tex-white">
+  <div class="max-w-4xl mx-auto px-6 pt-20 pb-16 text-center">
+    <p class="inline-block text-xs font-medium text-tealdark bg-tealtint rounded-full px-3 py-1 mb-5">What we've been up to</p>
+    <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-5">Our highlights</h1>
+    <p class="text-muted text-lg max-w-2xl mx-auto">Concerts, competitions, features, and milestones from chapters across the country.</p>
+  </div>
+</section>
+
+<section class="pt-16 pb-8">
+  <div class="max-w-5xl mx-auto px-6">
+    
+    <div class="mb-24">
+      <div class="md:flex md:items-start md:gap-16">
+        <h3 class="text-xl md:text-2xl font-semibold md:w-2/5 mb-3 md:mb-0">St. John Spring Coffeehouse</h3>
+        <div class="md:w-3/5"><p class="text-sm text-muted leading-6">The St. John's Chapter organized a fully student-run charity concert, and it was a huge success! We want to give a big thank you to all the talented performers who took the stage and everyone who joined us for the event.</p></div>
+      </div>
+      
+      <div data-carousel class="relative h-80 md:h-[440px] rounded-2xl overflow-hidden mt-8 select-none">
+        <img data-slide src="assets/images/hl-coffeehouse-1.jpg" alt="St. John Spring Coffeehouse, photo 1" loading="lazy" style="object-position: center 30%" class="absolute inset-0 w-full h-full object-cover "><img data-slide src="assets/images/hl-coffeehouse-2.jpg" alt="St. John Spring Coffeehouse, photo 2" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover hidden"><img data-slide src="assets/images/hl-coffeehouse-3.jpg" alt="St. John Spring Coffeehouse, photo 3" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover hidden">
+        <button data-prev aria-label="Previous photo" class="absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-ink text-xl font-semibold flex items-center justify-center shadow left-4">&#8249;</button>
+        <button data-next aria-label="Next photo" class="absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-ink text-xl font-semibold flex items-center justify-center shadow right-4">&#8250;</button>
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2"><button data-dot aria-label="Go to photo 1" class="w-2.5 h-2.5 rounded-full bg-white"></button><button data-dot aria-label="Go to photo 2" class="w-2.5 h-2.5 rounded-full bg-white/40"></button><button data-dot aria-label="Go to photo 3" class="w-2.5 h-2.5 rounded-full bg-white/40"></button></div>
+      </div>
+    </div>
+    
+    <div class="mb-24">
+      <div class="md:flex md:items-start md:gap-16">
+        <h3 class="text-xl md:text-2xl font-semibold md:w-2/5 mb-3 md:mb-0">Upper Canada College Nuite Bleue 2024</h3>
+        <div class="md:w-3/5"><p class="text-sm text-muted leading-6">In April 2024, Hope For Hearing was featured at Upper Canada College's annual spring musical concert, raising another $1,500 for Sunnybrook's Cochlear Implant Department. We're thankful to all the parents, students, and volunteers who helped make this event an incredible success. A special thanks to Dr. Ben Chan, Nuit Bleue's opening keynote speaker, who is an experienced audiologist at People's Hearing.</p></div>
+      </div>
+      
+      <div data-carousel class="relative h-80 md:h-[440px] rounded-2xl overflow-hidden mt-8 select-none">
+        <img data-slide src="assets/images/hl-nuitebleue2024-1.jpg" alt="Upper Canada College Nuite Bleue 2024, photo 1" loading="lazy" style="object-position: center 2%" class="absolute inset-0 w-full h-full object-cover "><img data-slide src="assets/images/hl-nuitebleue2024-2.jpg" alt="Upper Canada College Nuite Bleue 2024, photo 2" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover hidden"><img data-slide src="assets/images/hl-nuitebleue2024-3.jpg" alt="Upper Canada College Nuite Bleue 2024, photo 3" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover hidden">
+        <button data-prev aria-label="Previous photo" class="absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-ink text-xl font-semibold flex items-center justify-center shadow left-4">&#8249;</button>
+        <button data-next aria-label="Next photo" class="absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-ink text-xl font-semibold flex items-center justify-center shadow right-4">&#8250;</button>
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2"><button data-dot aria-label="Go to photo 1" class="w-2.5 h-2.5 rounded-full bg-white"></button><button data-dot aria-label="Go to photo 2" class="w-2.5 h-2.5 rounded-full bg-white/40"></button><button data-dot aria-label="Go to photo 3" class="w-2.5 h-2.5 rounded-full bg-white/40"></button></div>
+      </div>
+    </div>
+    
+    <div class="mb-24">
+      <div class="md:flex md:items-start md:gap-16">
+        <h3 class="text-xl md:text-2xl font-semibold md:w-2/5 mb-3 md:mb-0">Canada Youth Club Summit Feature</h3>
+        <div class="md:w-3/5"><p class="text-sm text-muted leading-6">Hope For Hearing was selected as one of the top 10 youth organizations to present at the Canada Youth Club Summit, a youth leadership event with Canada's top youth leaders. Check out some pictures taken of Hope For Hearing at CYCS, as well as features in media coverage and news articles!</p><div class="mt-4 flex flex-wrap gap-x-6 gap-y-2"><a href="https://microwei.net/appshare/1076892/3230688/7615/shareweb" target="_blank" rel="noopener" class="text-sm font-medium text-tealdark hover:text-teal">Micro Headline &rarr;</a><a href="https://news.cgctv.com/2024/03/13/%e4%b8%87%e4%b8%87%e6%b2%a1%e6%83%b3%e5%88%b0%ef%bc%8c%e8%bf%99%e5%b1%8a%e5%8a%a0%e6%8b%bf%e5%a4%a7%e9%ab%98%e4%b8%ad%e7%94%9f%e6%af%94-ai-%e6%9b%b4%e5%8f%af%e6%80%95-cycs-%e7%b2%be%e5%bd%a9/" target="_blank" rel="noopener" class="text-sm font-medium text-tealdark hover:text-teal">Global Chinese Convergence Media &rarr;</a></div></div>
+      </div>
+      
+      <div data-carousel class="relative h-80 md:h-[440px] rounded-2xl overflow-hidden mt-8 select-none">
+        <img data-slide src="assets/images/hl-cycs-1.jpg" alt="Canada Youth Club Summit, photo 1" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover "><img data-slide src="assets/images/hl-cycs-2.jpg" alt="Canada Youth Club Summit, photo 2" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover hidden"><img data-slide src="assets/images/hl-cycs-3.jpg" alt="Canada Youth Club Summit, photo 3" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover hidden">
+        <button data-prev aria-label="Previous photo" class="absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-ink text-xl font-semibold flex items-center justify-center shadow left-4">&#8249;</button>
+        <button data-next aria-label="Next photo" class="absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-ink text-xl font-semibold flex items-center justify-center shadow right-4">&#8250;</button>
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2"><button data-dot aria-label="Go to photo 1" class="w-2.5 h-2.5 rounded-full bg-white"></button><button data-dot aria-label="Go to photo 2" class="w-2.5 h-2.5 rounded-full bg-white/40"></button><button data-dot aria-label="Go to photo 3" class="w-2.5 h-2.5 rounded-full bg-white/40"></button></div>
+      </div>
+    </div>
+    
+    <div class="mb-24">
+      <div class="md:flex md:items-start md:gap-16">
+        <h3 class="text-xl md:text-2xl font-semibold md:w-2/5 mb-3 md:mb-0">Kitchener-Waterloo Charity Concert</h3>
+        <div class="md:w-3/5"><p class="text-sm text-muted leading-6">The Kitchener Waterloo Hope For Hearing chapter ran their own student-led concert! Renting out a venue, working with sponsors, promoting the event, and ultimately raising over $1,100! We're incredibly grateful to the KW chapter for their efforts and involvement in the Hope For Hearing cause.</p></div>
+      </div>
+      
+      <div data-carousel class="relative h-80 md:h-[440px] rounded-2xl overflow-hidden mt-8 select-none">
+        <img data-slide src="assets/images/hl-kwconcert-1.jpg" alt="Kitchener-Waterloo Charity Concert, photo 1" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover "><img data-slide src="assets/images/hl-kwconcert-2.jpg" alt="Kitchener-Waterloo Charity Concert, photo 2" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover hidden"><img data-slide src="assets/images/hl-kwconcert-3.jpg" alt="Kitchener-Waterloo Charity Concert, photo 3" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover hidden">
+        <button data-prev aria-label="Previous photo" class="absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-ink text-xl font-semibold flex items-center justify-center shadow left-4">&#8249;</button>
+        <button data-next aria-label="Next photo" class="absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-ink text-xl font-semibold flex items-center justify-center shadow right-4">&#8250;</button>
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2"><button data-dot aria-label="Go to photo 1" class="w-2.5 h-2.5 rounded-full bg-white"></button><button data-dot aria-label="Go to photo 2" class="w-2.5 h-2.5 rounded-full bg-white/40"></button><button data-dot aria-label="Go to photo 3" class="w-2.5 h-2.5 rounded-full bg-white/40"></button></div>
+      </div>
+    </div>
+    
+    <div class="mb-24">
+      <div class="md:flex md:items-start md:gap-16">
+        <h3 class="text-xl md:text-2xl font-semibold md:w-2/5 mb-3 md:mb-0">Canadian Hard of Hearing Association Article Feature</h3>
+        <div class="md:w-3/5"><p class="text-sm text-muted leading-6">Hope For Hearing was featured in a Canadian Hard of Hearing Association (CHHA) article!</p><div class="mt-4 flex flex-wrap gap-x-6 gap-y-2"><a href="https://newsite.chha.ca/hope-for-hearing/" target="_blank" rel="noopener" class="text-sm font-medium text-tealdark hover:text-teal">Read the CHHA article &rarr;</a></div></div>
+      </div>
+      
+    </div>
+    
+    <div class="mb-24">
+      <div class="md:flex md:items-start md:gap-16">
+        <h3 class="text-xl md:text-2xl font-semibold md:w-2/5 mb-3 md:mb-0">Sunnybrook Cochlear Implant Program hits 3,000th Implant Recipient</h3>
+        <div class="md:w-3/5"><p class="text-sm text-muted leading-6">&#127881; We're thrilled to celebrate a huge milestone with our partner, Sunnybrook Hospital's Cochlear Implant Program, as they reach their 3,000th implant recipient! To mark this incredible achievement, our entire organization is proud to donate towards supporting their life-changing work.</p><div class="mt-4 flex flex-wrap gap-x-6 gap-y-2"><a href="https://sunnybrook.ca/2023/08/sunnybrooks-cochlear-implant-program-marked-the-incredible-milestone-of-implanting-their-3000th-recipient/" target="_blank" rel="noopener" class="text-sm font-medium text-tealdark hover:text-teal">Read more at Sunnybrook &rarr;</a></div></div>
+      </div>
+      
+    </div>
+    
+    <div class="mb-24">
+      <div class="md:flex md:items-start md:gap-16">
+        <h3 class="text-xl md:text-2xl font-semibold md:w-2/5 mb-3 md:mb-0">Delmanor Senior Home Performances</h3>
+        <div class="md:w-3/5"><p class="text-sm text-muted leading-6">This August, Hope For Hearing was welcomed at Delmanor Northtown's residential home to organize a short music program with student performers. Rather than a fundraiser for our cause, we used this opportunity to spread our love of music to the elderly, as they are disproportionally the most affected by hearing loss.</p></div>
+      </div>
+      
+      <div data-carousel class="relative h-80 md:h-[440px] rounded-2xl overflow-hidden mt-8 select-none">
+        <img data-slide src="assets/images/hl-delmanor-1.jpg" alt="Delmanor Senior Home Performances, photo 1" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover "><img data-slide src="assets/images/hl-delmanor-2.jpg" alt="Delmanor Senior Home Performances, photo 2" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover hidden"><img data-slide src="assets/images/hl-delmanor-3.jpg" alt="Delmanor Senior Home Performances, photo 3" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover hidden">
+        <button data-prev aria-label="Previous photo" class="absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-ink text-xl font-semibold flex items-center justify-center shadow left-4">&#8249;</button>
+        <button data-next aria-label="Next photo" class="absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-ink text-xl font-semibold flex items-center justify-center shadow right-4">&#8250;</button>
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2"><button data-dot aria-label="Go to photo 1" class="w-2.5 h-2.5 rounded-full bg-white"></button><button data-dot aria-label="Go to photo 2" class="w-2.5 h-2.5 rounded-full bg-white/40"></button><button data-dot aria-label="Go to photo 3" class="w-2.5 h-2.5 rounded-full bg-white/40"></button></div>
+      </div>
+    </div>
+    
+    <div class="mb-24">
+      <div class="md:flex md:items-start md:gap-16">
+        <h3 class="text-xl md:text-2xl font-semibold md:w-2/5 mb-3 md:mb-0">Upper Canada College Nuite Bleue 2023</h3>
+        <div class="md:w-3/5"><p class="text-sm text-muted leading-6">In April 2023, Hope For Hearing was featured at Upper Canada College's annual spring musical concert, raising $2,000 for Sunnybrook's Cochlear Implant Department. We're incredibly thankful to all of the performers and parents who supported our cause.</p></div>
+      </div>
+      
+      <div data-carousel class="relative h-80 md:h-[440px] rounded-2xl overflow-hidden mt-8 select-none">
+        <img data-slide src="assets/images/hl-nuitebleue2023-1.jpg" alt="Upper Canada College Nuite Bleue 2023, photo 1" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover "><img data-slide src="assets/images/hl-nuitebleue2023-2.jpg" alt="Upper Canada College Nuite Bleue 2023, photo 2" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover hidden"><img data-slide src="assets/images/hl-nuitebleue2023-3.jpg" alt="Upper Canada College Nuite Bleue 2023, photo 3" loading="lazy" style="object-position: center 50%" class="absolute inset-0 w-full h-full object-cover hidden">
+        <button data-prev aria-label="Previous photo" class="absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-ink text-xl font-semibold flex items-center justify-center shadow left-4">&#8249;</button>
+        <button data-next aria-label="Next photo" class="absolute top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-ink text-xl font-semibold flex items-center justify-center shadow right-4">&#8250;</button>
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2"><button data-dot aria-label="Go to photo 1" class="w-2.5 h-2.5 rounded-full bg-white"></button><button data-dot aria-label="Go to photo 2" class="w-2.5 h-2.5 rounded-full bg-white/40"></button><button data-dot aria-label="Go to photo 3" class="w-2.5 h-2.5 rounded-full bg-white/40"></button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="pt-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="md:flex md:justify-between mb-16 gap-10">
+      <div class="mb-10 md:mb-0 max-w-xs">
+        <a href="index.html" class="inline-block mb-4"><img src="assets/images/logo-black.png" alt="Hope For Hearing" class="h-10 w-auto"></a>
+        <p class="text-sm text-muted mb-5">A student-led nonprofit raising funds and awareness for hearing loss across Canada, in support of Sunnybrook's Cochlear Implant Program.</p>
+        <a href="https://secure.sunnybrook.ca/registrant/TeamFundraisingPage.aspx?teamID=1008277" target="_blank" rel="noopener" class="inline-block bg-ink text-white text-sm font-medium rounded-full px-5 py-2.5 hover:bg-black">Donate</a>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-10 text-sm">
+        <div>
+          <p class="font-semibold mb-3">Quick Links</p>
+          <ul class="space-y-2 text-muted">
+            <li><a href="about.html" class="hover:text-ink">Our Mission</a></li>
+            <li><a href="team.html" class="hover:text-ink">Executive Team</a></li>
+            <li><a href="chapters.html" class="hover:text-ink">Chapters</a></li>
+            <li><a href="highlights.html" class="hover:text-ink">Highlights</a></li>
+            <li><a href="contact.html" class="hover:text-ink">Get Involved</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold mb-3">Get in Touch</p>
+          <ul class="space-y-2 text-muted">
+            <li><a href="tel:2679518429" class="hover:text-ink">267-951-8429</a></li>
+            <li><a href="mailto:info@hopeforhearing.ca" class="hover:text-ink">info@hopeforhearing.ca</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold mb-3">Socials</p>
+          <ul class="space-y-2 text-muted">
+            <li><a href="https://www.instagram.com/hopeforhearing/" target="_blank" rel="noopener" class="hover:text-ink">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/company/hopeforhearing" target="_blank" rel="noopener" class="hover:text-ink">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-black/10 py-6 text-xs text-muted flex flex-wrap gap-2 justify-between">
+      <span>&copy; 2026 Hope For Hearing. All rights reserved.</span>
+      <span>Partnered with the Sunnybrook Foundation</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('[data-carousel]').forEach(function (c) {
+  var slides = c.querySelectorAll('[data-slide]');
+  var dots = c.querySelectorAll('[data-dot]');
+  var i = 0;
+  function show(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach(function (s, j) { s.classList.toggle('hidden', j !== i); });
+    dots.forEach(function (d, j) {
+      d.classList.toggle('bg-white', j === i);
+      d.classList.toggle('bg-white/40', j !== i);
+    });
+  }
+  c.querySelector('[data-prev]').addEventListener('click', function () { show(i - 1); });
+  c.querySelector('[data-next]').addEventListener('click', function () { show(i + 1); });
+  show(0);
+});
+</script>
+</body>
+</html>

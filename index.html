@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hope For Hearing | Hearing is a gift that everyone deserves</title>
+<link rel="icon" href="assets/images/icon.png">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink: 'rgba(0,0,0,0.9)',
+        muted: '#666666',
+        page: '#f7fafc',
+        teal: '#1fb5ba',
+        tealdark: '#178f93',
+        tealtint: 'rgba(31,181,186,0.14)',
+      },
+      fontFamily: {
+        sans: ['Arial','Helvetica','Segoe UI','sans-serif'],
+      },
+      fontSize: {
+        xs: ['14px', { lineHeight: '20px' }],
+        sm: ['16px', { lineHeight: '26px' }],
+      }
+    }
+  }
+}
+</script>
+<style>
+  body {
+    -webkit-font-smoothing: antialiased;
+    background-color: #f7fafc;
+  }
+  /* soft decorative washes for white sections, calm not a tech grid */
+  .tex-white {
+    background-color: #ffffff;
+    background-image:
+      radial-gradient(640px 320px at 12% 0%, rgba(31,181,186,0.06), transparent 70%),
+      radial-gradient(520px 280px at 88% 20%, rgba(0,0,0,0.03), transparent 70%);
+  }
+  /* discrete spinning ring of light on the Donate button border only */
+  @property --ga { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+  @keyframes glowspin { to { --ga: 360deg; } }
+  .glow { position: relative; box-shadow: 0 0 12px rgba(31,181,186,0.22); }
+  .glow::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 9999px;
+    padding: 3px;
+    background: conic-gradient(from var(--ga),
+      rgba(31,181,186,0) 0deg,
+      rgba(127,240,244,0.9) 70deg,
+      rgba(255,255,255,0.95) 100deg,
+      rgba(127,240,244,0.9) 130deg,
+      rgba(31,181,186,0) 200deg,
+      rgba(31,181,186,0) 360deg);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    animation: glowspin 3s linear infinite;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body class="font-sans text-ink">
+
+<header class="bg-white sticky top-0 z-50 shadow-sm">
+  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="shrink-0">
+      <img src="assets/images/logo-black.png" alt="Hope For Hearing" class="h-10 w-auto">
+    </a>
+    <nav class="hidden lg:flex items-center gap-6 text-sm"><a href="index.html" class="text-ink font-semibold">Home</a><a href="about.html" class="text-ink/70 hover:text-ink">About</a><a href="team.html" class="text-ink/70 hover:text-ink">Team</a><a href="hearing-loss.html" class="text-ink/70 hover:text-ink">Hearing Loss</a><a href="chapters.html" class="text-ink/70 hover:text-ink">Chapters</a><a href="highlights.html" class="text-ink/70 hover:text-ink">Highlights</a><a href="contact.html" class="text-ink/70 hover:text-ink">Contact</a></nav>
+    <div class="flex items-center gap-4">
+      <a href="contact.html" class="hidden md:inline text-sm text-ink/70 hover:text-ink">Get Involved</a>
+      <a href="https://secure.sunnybrook.ca/registrant/TeamFundraisingPage.aspx?teamID=1008277" target="_blank" rel="noopener" class="glow text-sm font-semibold bg-teal text-white rounded-full px-6 py-2.5 hover:bg-tealdark">Donate</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="bg-cover bg-center" style="background-image: linear-gradient(rgba(8,20,22,0.46), rgba(8,20,22,0.58)), url('assets/images/home-hero-bg.jpg');">
+  <div class="max-w-4xl mx-auto px-6 pt-28 pb-16 text-center">
+    <h1 class="text-6xl md:text-7xl font-bold tracking-tight mb-6 text-white">Hope For Hearing</h1>
+    <p class="text-white/85 text-lg md:text-xl max-w-2xl mx-auto mb-9">Hearing is a gift that everyone deserves. Help make a difference in someone's life by providing them the treatment to regain their hearing.</p>
+    <div class="flex items-center justify-center gap-5 mb-10">
+      <a href="https://secure.sunnybrook.ca/registrant/TeamFundraisingPage.aspx?teamID=1008277" target="_blank" rel="noopener" class="glow inline-block bg-teal text-white text-base font-semibold rounded-full px-9 py-4 hover:bg-tealdark">Donate</a>
+      <a href="contact.html" class="inline-block bg-white text-ink text-base font-semibold rounded-full px-9 py-4 hover:bg-gray-100">Get Involved</a>
+    </div>
+    <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-sm font-medium">
+      <span class="flex items-center gap-2 text-white"><svg class="w-4 h-4 text-teal" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 100 16A8 8 0 008 0zm3.7 6.2l-4.2 4.2a.75.75 0 01-1.06 0L4.3 8.3a.75.75 0 111.06-1.06l1.6 1.6 3.67-3.7a.75.75 0 111.06 1.06z"/></svg>$15,000+ raised since 2023</span>
+      <span class="flex items-center gap-2 text-white"><svg class="w-4 h-4 text-teal" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 100 16A8 8 0 008 0zm3.7 6.2l-4.2 4.2a.75.75 0 01-1.06 0L4.3 8.3a.75.75 0 111.06-1.06l1.6 1.6 3.67-3.7a.75.75 0 111.06 1.06z"/></svg>500+ student volunteers</span>
+      <span class="flex items-center gap-2 text-white"><svg class="w-4 h-4 text-teal" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 100 16A8 8 0 008 0zm3.7 6.2l-4.2 4.2a.75.75 0 01-1.06 0L4.3 8.3a.75.75 0 111.06-1.06l1.6 1.6 3.67-3.7a.75.75 0 111.06 1.06z"/></svg>12+ chapters across Canada</span>
+    </div>
+  </div>
+</section>
+
+<section class="tex-white">
+  <div class="max-w-6xl mx-auto px-6 pt-16">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <img src="assets/images/home-conference.jpg" alt="Hope For Hearing team presenting at a conference" class="w-full h-72 md:h-96 object-cover rounded-2xl shadow-sm">
+      <img src="assets/images/home-threeboys.jpg" alt="Hope For Hearing volunteers" class="w-full h-72 md:h-96 object-cover rounded-2xl shadow-sm">
+      <img src="assets/images/home-bakesale.jpg" alt="Chapter bake sale fundraiser" class="w-full h-72 md:h-96 object-cover rounded-2xl shadow-sm">
+    </div>
+  </div>
+  <p class="text-center text-xs text-muted pt-4 pb-12">Chapters at 12+ schools and universities across Canada</p>
+</section>
+
+<!-- STAT TRIO -->
+<section class="py-24">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-center max-w-xl mx-auto mb-12">Hearing loss is closer to home than you think</h2>
+    <div class="grid md:grid-cols-3 gap-4">
+      <div class="rounded-2xl p-8 bg-tealtint">
+        <p class="text-4xl font-bold text-tealdark mb-2">60%</p>
+        <p class="text-sm text-ink/70">of Canadians aged 19 to 79 have some form of hearing loss, most of it undiagnosed and untreated.</p>
+      </div>
+      <div class="rounded-2xl p-8 bg-tealtint">
+        <p class="text-4xl font-bold text-tealdark mb-2">$15,000+</p>
+        <p class="text-sm text-ink/70">raised since February 2023 by student chapters through concerts, bake sales, and community events.</p>
+      </div>
+      <div class="rounded-2xl p-8 bg-tealtint">
+        <p class="text-4xl font-bold text-tealdark mb-2">500+</p>
+        <p class="text-sm text-ink/70">student volunteers involved across Canada, from the Greater Toronto Area to New Brunswick.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUNNYBROOK -->
+<section class="py-24">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="md:flex md:items-start md:gap-16">
+      <div class="md:w-1/2">
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-5">Partnered with Sunnybrook Hospital</h2>
+        <img src="assets/images/sunnybrook-logo.png" alt="Sunnybrook logo" class="h-12 w-auto">
+      </div>
+      <p class="text-sm text-muted md:w-1/2 mt-6 md:mt-2">We are incredibly grateful to work hand-in-hand with our partner, Sunnybrook Hospital. 100% of your donations will go directly to Sunnybrook Foundation's Cochlear Implant Program, where they'll be used for Research &amp; Development.</p>
+    </div>
+    <img src="assets/images/home-podium.jpg" alt="Speaking in support of Sunnybrook" style="object-position: center 88%" class="w-full h-[420px] object-cover rounded-2xl shadow-sm mt-14">
+  </div>
+</section>
+
+<!-- TEAM PREVIEW -->
+<section class="pb-24">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="md:flex md:items-start md:gap-16 mb-10">
+      <h2 class="text-3xl md:text-4xl font-bold tracking-tight md:w-1/2">Meet our team</h2>
+      <div class="md:w-1/2 mt-4 md:mt-2">
+        <p class="text-sm text-muted mb-4">Our team consists of high school students looking to make an impact. Hope For Hearing is comprised of various chapters led by our dedicated chapter heads across Canada, each leading a team of their own.</p>
+        <a href="team.html" class="text-sm font-medium text-tealdark hover:text-teal">Meet the executive team &rarr;</a>
+      </div>
+    </div>
+    <img src="assets/images/team-hero.jpg" alt="Hope For Hearing chapter heads on stage" class="w-full h-[420px] object-cover rounded-2xl shadow-sm">
+  </div>
+</section>
+
+<footer class="pt-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="md:flex md:justify-between mb-16 gap-10">
+      <div class="mb-10 md:mb-0 max-w-xs">
+        <a href="index.html" class="inline-block mb-4"><img src="assets/images/logo-black.png" alt="Hope For Hearing" class="h-10 w-auto"></a>
+        <p class="text-sm text-muted mb-5">A student-led nonprofit raising funds and awareness for hearing loss across Canada, in support of Sunnybrook's Cochlear Implant Program.</p>
+        <a href="https://secure.sunnybrook.ca/registrant/TeamFundraisingPage.aspx?teamID=1008277" target="_blank" rel="noopener" class="inline-block bg-ink text-white text-sm font-medium rounded-full px-5 py-2.5 hover:bg-black">Donate</a>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-10 text-sm">
+        <div>
+          <p class="font-semibold mb-3">Quick Links</p>
+          <ul class="space-y-2 text-muted">
+            <li><a href="about.html" class="hover:text-ink">Our Mission</a></li>
+            <li><a href="team.html" class="hover:text-ink">Executive Team</a></li>
+            <li><a href="chapters.html" class="hover:text-ink">Chapters</a></li>
+            <li><a href="highlights.html" class="hover:text-ink">Highlights</a></li>
+            <li><a href="contact.html" class="hover:text-ink">Get Involved</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold mb-3">Get in Touch</p>
+          <ul class="space-y-2 text-muted">
+            <li><a href="tel:2679518429" class="hover:text-ink">267-951-8429</a></li>
+            <li><a href="mailto:info@hopeforhearing.ca" class="hover:text-ink">info@hopeforhearing.ca</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold mb-3">Socials</p>
+          <ul class="space-y-2 text-muted">
+            <li><a href="https://www.instagram.com/hopeforhearing/" target="_blank" rel="noopener" class="hover:text-ink">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/company/hopeforhearing" target="_blank" rel="noopener" class="hover:text-ink">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-black/10 py-6 text-xs text-muted flex flex-wrap gap-2 justify-between">
+      <span>&copy; 2026 Hope For Hearing. All rights reserved.</span>
+      <span>Partnered with the Sunnybrook Foundation</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>More on Hearing Loss | Hope For Hearing</title>
+<link rel="icon" href="assets/images/icon.png">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink: 'rgba(0,0,0,0.9)',
+        muted: '#666666',
+        page: '#f7fafc',
+        teal: '#1fb5ba',
+        tealdark: '#178f93',
+        tealtint: 'rgba(31,181,186,0.14)',
+      },
+      fontFamily: {
+        sans: ['Arial','Helvetica','Segoe UI','sans-serif'],
+      },
+      fontSize: {
+        xs: ['14px', { lineHeight: '20px' }],
+        sm: ['16px', { lineHeight: '26px' }],
+      }
+    }
+  }
+}
+</script>
+<style>
+  body {
+    -webkit-font-smoothing: antialiased;
+    background-color: #f7fafc;
+  }
+  /* soft decorative washes for white sections, calm not a tech grid */
+  .tex-white {
+    background-color: #ffffff;
+    background-image:
+      radial-gradient(640px 320px at 12% 0%, rgba(31,181,186,0.06), transparent 70%),
+      radial-gradient(520px 280px at 88% 20%, rgba(0,0,0,0.03), transparent 70%);
+  }
+  /* discrete spinning ring of light on the Donate button border only */
+  @property --ga { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+  @keyframes glowspin { to { --ga: 360deg; } }
+  .glow { position: relative; box-shadow: 0 0 12px rgba(31,181,186,0.22); }
+  .glow::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 9999px;
+    padding: 3px;
+    background: conic-gradient(from var(--ga),
+      rgba(31,181,186,0) 0deg,
+      rgba(127,240,244,0.9) 70deg,
+      rgba(255,255,255,0.95) 100deg,
+      rgba(127,240,244,0.9) 130deg,
+      rgba(31,181,186,0) 200deg,
+      rgba(31,181,186,0) 360deg);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    animation: glowspin 3s linear infinite;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body class="font-sans text-ink">
+
+<header class="bg-white sticky top-0 z-50 shadow-sm">
+  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="shrink-0">
+      <img src="assets/images/logo-black.png" alt="Hope For Hearing" class="h-10 w-auto">
+    </a>
+    <nav class="hidden lg:flex items-center gap-6 text-sm"><a href="index.html" class="text-ink/70 hover:text-ink">Home</a><a href="about.html" class="text-ink/70 hover:text-ink">About</a><a href="team.html" class="text-ink/70 hover:text-ink">Team</a><a href="hearing-loss.html" class="text-ink font-semibold">Hearing Loss</a><a href="chapters.html" class="text-ink/70 hover:text-ink">Chapters</a><a href="highlights.html" class="text-ink/70 hover:text-ink">Highlights</a><a href="contact.html" class="text-ink/70 hover:text-ink">Contact</a></nav>
+    <div class="flex items-center gap-4">
+      <a href="contact.html" class="hidden md:inline text-sm text-ink/70 hover:text-ink">Get Involved</a>
+      <a href="https://secure.sunnybrook.ca/registrant/TeamFundraisingPage.aspx?teamID=1008277" target="_blank" rel="noopener" class="glow text-sm font-semibold bg-teal text-white rounded-full px-6 py-2.5 hover:bg-tealdark">Donate</a>
+    </div>
+  </div>
+</header>
+
+<section class="tex-white">
+  <div class="max-w-4xl mx-auto px-6 pt-20 pb-16 text-center">
+    <p class="inline-block text-xs font-medium text-tealdark bg-tealtint rounded-full px-3 py-1 mb-5">Quick facts</p>
+    <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-5">More on hearing loss</h1>
+    <p class="text-muted text-lg max-w-2xl mx-auto">Hearing loss is an incredibly overlooked issue in society, and many people do not have a full understanding of what it looks like. So, we compiled a brief list of facts for your understanding.</p>
+  </div>
+</section>
+
+<section class="py-16">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="grid md:grid-cols-2 gap-4">
+      
+      <div class="rounded-2xl p-8 bg-tealtint">
+        <p class="font-semibold text-tealdark mb-3">How many Canadians have hearing loss?</p>
+        <p class="text-sm text-ink/70 leading-6">According to Statistics Canada, <strong>6 in 10</strong> Canadians will experience some form of hearing loss at some point in their lives. Although this statistic is huge, keep in mind it includes both those diagnosed and undiagnosed with hearing loss. Hearing loss is also different from being deaf.</p>
+      </div>
+      
+      <div class="rounded-2xl p-8 bg-tealtint">
+        <p class="font-semibold text-tealdark mb-3">Why aren't people properly diagnosed?</p>
+        <p class="text-sm text-ink/70 leading-6">There's a huge stigma surrounding hearing loss. Even if someone knows that they have hearing loss, they might not want to be officially diagnosed and receive the treatment they need. Many people are afraid that, with the diagnosis, they'll be perceived by family and friends as someone with a &ldquo;disability&rdquo;.</p>
+      </div>
+      
+      <div class="rounded-2xl p-8 bg-tealtint">
+        <p class="font-semibold text-tealdark mb-3">What are the effects of hearing loss?</p>
+        <p class="text-sm text-ink/70 leading-6">Imagine you just came out of a swimming pool, and there was water stuck in your ear, causing a strong blurriness of all the sounds around you. Now imagine that feeling never went away. Communication would be far more difficult, straining relationships with friends and family. Parties, concerts, and social events would be less enjoyable. Hearing loss causes a strong sense of isolation and loneliness, often leading to declines in mental health.</p>
+      </div>
+      
+      <div class="rounded-2xl p-8 bg-tealtint">
+        <p class="font-semibold text-tealdark mb-3">How do people get hearing loss? How can I prevent it?</p>
+        <p class="text-sm text-ink/70 leading-6">Hearing loss, unlike deafness, is often acquired: the accumulation of various factors over many years. The most common factor is constant exposure to loud sounds (75+ decibels), such as playing in an orchestra, listening to loud music, or regularly going to parties. Avoiding hearing loss is simple: identify the sources of loud sound in your life and protect your ears around them.</p>
+      </div>
+    </div>
+    <div class="rounded-2xl p-10 bg-white mt-4 shadow-sm md:flex md:items-center md:gap-10">
+      <div class="md:w-2/3">
+        <p class="font-semibold text-lg mb-3">Is hearing loss curable?</p>
+        <p class="text-sm text-ink/70 leading-6 mb-3">Absolutely! 90% of those affected by hearing loss can improve their quality of life through changing their environment, seeking professional treatment, or wearing hearing aids.</p>
+        <p class="text-sm text-ink/70 leading-6">Sunnybrook Hospital's Cochlear Department is dedicated to helping those with hearing loss get the help they need, and it's exactly where your donations go.</p>
+      </div>
+      <div class="mt-6 md:mt-0 md:w-1/3 text-center">
+        <a href="https://secure.sunnybrook.ca/registrant/TeamFundraisingPage.aspx?teamID=1008277" target="_blank" rel="noopener" class="glow inline-block bg-teal text-white text-sm font-semibold rounded-full px-6 py-3 hover:bg-tealdark">Donate to the program</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="pt-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="md:flex md:justify-between mb-16 gap-10">
+      <div class="mb-10 md:mb-0 max-w-xs">
+        <a href="index.html" class="inline-block mb-4"><img src="assets/images/logo-black.png" alt="Hope For Hearing" class="h-10 w-auto"></a>
+        <p class="text-sm text-muted mb-5">A student-led nonprofit raising funds and awareness for hearing loss across Canada, in support of Sunnybrook's Cochlear Implant Program.</p>
+        <a href="https://secure.sunnybrook.ca/registrant/TeamFundraisingPage.aspx?teamID=1008277" target="_blank" rel="noopener" class="inline-block bg-ink text-white text-sm font-medium rounded-full px-5 py-2.5 hover:bg-black">Donate</a>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-10 text-sm">
+        <div>
+          <p class="font-semibold mb-3">Quick Links</p>
+          <ul class="space-y-2 text-muted">
+            <li><a href="about.html" class="hover:text-ink">Our Mission</a></li>
+            <li><a href="team.html" class="hover:text-ink">Executive Team</a></li>
+            <li><a href="chapters.html" class="hover:text-ink">Chapters</a></li>
+            <li><a href="highlights.html" class="hover:text-ink">Highlights</a></li>
+            <li><a href="contact.html" class="hover:text-ink">Get Involved</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold mb-3">Get in Touch</p>
+          <ul class="space-y-2 text-muted">
+            <li><a href="tel:2679518429" class="hover:text-ink">267-951-8429</a></li>
+            <li><a href="mailto:info@hopeforhearing.ca" class="hover:text-ink">info@hopeforhearing.ca</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold mb-3">Socials</p>
+          <ul class="space-y-2 text-muted">
+            <li><a href="https://www.instagram.com/hopeforhearing/" target="_blank" rel="noopener" class="hover:text-ink">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/company/hopeforhearing" target="_blank" rel="noopener" class="hover:text-ink">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-black/10 py-6 text-xs text-muted flex flex-wrap gap-2 justify-between">
+      <span>&copy; 2026 Hope For Hearing. All rights reserved.</span>
+      <span>Partnered with the Sunnybrook Foundation</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
